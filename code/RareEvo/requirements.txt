@@ -1,0 +1,10 @@
+mcp>=1.10,<2
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+numpy>=1.26
+torch>=2.2
+scikit-learn>=1.4
+PyYAML>=6
+sentence-transformers>=3
+python-multipart>=0.0.20

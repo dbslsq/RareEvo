@@ -1,0 +1,20 @@
+# 模型端点配置（脱敏，不含密钥；密钥从环境变量读取）
+
+providers:
+  deepseek:
+    type: openai_compatible
+    base_url: https://api.deepseek.com/v1
+    api_key_env: DEEPSEEK_API_KEY
+    models:
+      - {id: deepseek-chat, type: chat, context: 65536, note: 主推理模型}
+
+  self_hosted:
+    type: openai_compatible
+    base_url: http://127.0.0.1:8601/v1
+    models:
+      - {id: BAAI/bge-small-zh-v1.5, type: embedding, dimension: 512}
+      - {id: BAAI/bge-reranker-base, type: rerank, endpoint: /rerank}
+defaults:
+  chat_model: deepseek-chat
+  embedding_model: BAAI/bge-small-zh-v1.5
+  rerank_model: BAAI/bge-reranker-base

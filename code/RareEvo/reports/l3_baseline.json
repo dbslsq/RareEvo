@@ -1,0 +1,9 @@
+{
+  "method": "standard_exact_idf",
+  "queries": 60,
+  "top1_accuracy": 1.0,
+  "top3_accuracy": 1.0,
+  "evidence_complete_rate": 1.0,
+  "avg_rounds": 1.0,
+  "avg_latency_ms": 0.07332
+}

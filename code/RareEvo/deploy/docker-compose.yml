@@ -1,0 +1,44 @@
+# RareEvo 自研 MCP 服务编排（Nexent 平台本身由 nexent-develop/deploy 部署）
+
+
+services:
+  rare-disease-kg:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    command: python -m mcp_services.rare_disease_kg
+    environment:
+      KG_PATH: /app/artifacts/relations.jsonl
+    ports: ["127.0.0.1:8001:8001"]
+    volumes:
+      - ..:/app
+    restart: unless-stopped
+
+  phenotype-normalizer:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    command: python -m mcp_services.phenotype_normalizer
+    environment:
+      HPO_SYNONYMS: /app/data/processed/synonyms_hpo.json
+      EMBED_BASE_URL: ${EMBED_BASE_URL:-http://host.docker.internal:8601/v1}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+    ports: ["127.0.0.1:8002:8002"]
+    volumes:
+      - ..:/app
+    restart: unless-stopped
+
+  guideline-retriever:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    command: python -m mcp_services.guideline_retriever
+    environment:
+      EMBED_BASE_URL: ${EMBED_BASE_URL:-http://host.docker.internal:8601/v1}
+    ports: ["127.0.0.1:8003:8003"]
+    volumes:
+      - ..:/app
+    restart: unless-stopped

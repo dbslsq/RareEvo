@@ -1,0 +1,7 @@
+{
+  "queries": 120,
+  "top1_hit_rate": 0.9,
+  "top5_hit_rate": 0.9917,
+  "mrr": 0.9444,
+  "locator_accuracy": 1.0
+}

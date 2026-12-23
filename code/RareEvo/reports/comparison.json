@@ -1,0 +1,25 @@
+{
+  "dataset_sha256": "54707f5b6a61d4daae69943c2fe41a61781d2bcefb4120a7fe6ae4a157ee0dd1",
+  "queries": 120,
+  "mcp_before": {
+    "hit1": 2,
+    "hit5": 20,
+    "mrr5": 0.06417,
+    "median_ms": 2424.2,
+    "mean_ms": 2346.8
+  },
+  "mcp_after": {
+    "hit1": 120,
+    "hit5": 120,
+    "mrr5": 1.0,
+    "median_ms": 2404.4,
+    "mean_ms": 2376.9
+  },
+  "aidp_after": {
+    "hit1": 120,
+    "hit5": 120,
+    "mrr5": 1.0,
+    "median_ms": 504.0,
+    "mean_ms": 591.5
+  }
+}

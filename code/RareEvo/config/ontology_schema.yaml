@@ -1,0 +1,38 @@
+# RareEvo 本体 Schema（七类实体 / 六类关系 / 标准锚点映射）
+# 可热加载：国家卫健委发布新目录时只需更新本文件与标准层数据，
+# 图谱服务重载后立即生效，无需重建智能体。
+
+concept_types:
+  - Disease
+  - Phenotype
+  - LabTest
+  - Finding
+  - Drug
+  - Department
+  - Evidence
+
+relations:
+  - {name: presents,     src: Disease,     dst: Phenotype,  difficulty: medium, evidence_required: true}
+  - {name: suggests,     src: Phenotype,   dst: Disease,    difficulty: high,   evidence_required: true}
+  - {name: diagnosed_by, src: Disease,     dst: LabTest,    difficulty: low,    evidence_required: true}
+  - {name: treated_by,   src: Disease,     dst: Drug,       difficulty: low,    evidence_required: true}
+  - {name: managed_in,   src: Disease,     dst: Department, difficulty: low,    evidence_required: true}
+  - {name: supported_by, src: Disease,     dst: Evidence,   difficulty: trivial, evidence_required: true}
+
+standard_anchors:
+  Disease:   [ORDO, ICD-10, ICD-11, 国家罕见病目录]
+  Phenotype: [HPO]
+  LabTest:   [LOINC]
+  Finding:   [HPO]
+  Drug:      [ATC]
+  Department: [医院科室字典]
+  Evidence:  [文档段落ID]
+
+# 示例概念条目（真实运行时由标准层数据批量生成，本文件仅示格式）
+concepts:
+  - {id: "ORDO:0003053", type: Disease, label: "庞贝病", aliases: ["Pompe disease", "糖原贮积病II型", "酸性α-葡萄糖苷酶缺乏症"]}
+  - {id: "HP:0001250",   type: Phenotype, label: "肌张力低下", aliases: ["肌张力减低", "hypotonia"]}
+  - {id: "HP:0001945",   type: Phenotype, label: "发热", aliases: ["体温升高", "fever"]}
+  - {id: "HP:0001252",   type: Phenotype, label: "肌无力", aliases: ["肌力下降", "muscle weakness"]}
+  - {id: "LOINC:2532-0", type: LabTest,  label: "酸性α-葡萄糖苷酶活性", aliases: ["GAA酶活性"]}
+  - {id: "ATC:001", type: Drug, label: "艾糖酶", aliases: ["alglucosidase alfa"]}

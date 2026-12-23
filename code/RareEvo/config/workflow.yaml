@@ -1,0 +1,50 @@
+# L3 工作流模板声明：Skill 依赖图 + 工具契约
+# 跨行业迁移只改本文件（本体 Schema + 工具绑定），不改 Skill 定义与提示词。
+
+name: rare_disease_workup
+version: "1.2.0"
+description: 罕见病多源证据推理与决策溯源的可复用工作流模板
+
+inputs:
+  - {name: patient_context, type: string, required: false}
+  - {name: age, type: number, required: false}
+  - {name: budget, type: number, default: 3, description: 单轮最大检索轮数}
+
+skills:
+  - route_to_differential
+  - symptom_extraction
+  - entity_linking
+  - kg_query
+  - evidence_lookup
+  - conflict_check
+  - confidence_calibrate
+
+tool_contracts:
+  kg_query:
+    mcp: rare_disease_kg
+    read_only: true
+    required_evidence: true
+  evidence_lookup:
+    mcp: guideline_retriever
+    read_only: true
+    required_evidence: true
+    require_locator: true
+  normalize_phenotype:
+    mcp: phenotype_normalizer
+    read_only: true
+
+exit_conditions:
+  - {type: confidence, threshold: 0.75}
+  - {type: no_new_evidence}
+  - {type: round_budget, value: 3}
+
+output_contract:
+  - candidates: [{disease_id, label, confidence, evidence_ids}]
+  - required_checks: []
+  - referral_pathway: []
+  - evidence_chain: []
+
+portability:
+  note: >-
+    本体采用「标准锚定」设计，不依赖医疗专属概念；迁移到其他低资源垂直领域时
+    只需替换 ontology_schema.yaml 与 mcp 绑定，Skill 与提示词保持不变。
