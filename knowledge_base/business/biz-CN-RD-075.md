@@ -1,0 +1,53 @@
+# 临床情景：多种酰基辅酶A脱氢酶缺乏症
+
+本文档为**结构化临床情景**（非真实患者原始病历），由该疾病在 HPO 策展标注库中的表型集合归一化生成，每一段落中的表型均标注 HPO 标识与文献证据（PMID），可用于演示「沉睡线索挖掘」与「表型归一化」流程。
+
+## 主诉
+多种酰基辅酶A脱氢酶缺乏症患者，因「肌张力低下、低血糖、循环肌酸激酶活性升高」就诊。
+
+## 现病史
+患者自幼/青年期起肌痛（HP:0003326，关联强度 HP:0040282，证据 ORPHA:26791）；近端肌无力（HP:0003701，关联强度 HP:0040282，证据 ORPHA:26791）；Exercise-induced muscle fatigue（HP:0009020，关联强度 HP:0040282，证据 ORPHA:26791）；Phenotypic abnormality（HP:0000118，关联强度 HP:0040283，证据 ORPHA:26791）；前囟宽大（HP:0000260，关联强度 HP:0040283，证据 ORPHA:26791）；前额高（HP:0000348，关联强度 HP:0040283，证据 ORPHA:26791）；耳廓形态异常（HP:0000377，关联强度 HP:0040283，证据 ORPHA:26791）。
+
+## 体格检查与辅助检查
+内眦距增宽（HP:0000506）；骨骼系统异常（HP:0000924）；癫痫发作（HP:0001250）；无反射（HP:0001284）；肝功能减退（HP:0001410）；心脏形态异常（HP:0001627）。
+
+## 既往史与家族史
+既往体健，否认传染病史；家族中无类似疾病记录。
+
+## 溯源说明
+
+肌张力低下 ← HP:0001252 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0001252（PMID ORPHA:26791）
+
+低血糖 ← HP:0001943 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0001943（PMID ORPHA:26791）
+
+循环肌酸激酶活性升高 ← HP:0003236 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0003236（PMID ORPHA:26791）
+
+肌痛 ← HP:0003326 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0003326（PMID ORPHA:26791）
+
+近端肌无力 ← HP:0003701 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0003701（PMID ORPHA:26791）
+
+Exercise-induced muscle fatigue ← HP:0009020 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0009020（PMID ORPHA:26791）
+
+Phenotypic abnormality ← HP:0000118 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0000118（PMID ORPHA:26791）
+
+前囟宽大 ← HP:0000260 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0000260（PMID ORPHA:26791）
+
+前额高 ← HP:0000348 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0000348（PMID ORPHA:26791）
+
+耳廓形态异常 ← HP:0000377 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0000377（PMID ORPHA:26791）
+
+内眦距增宽 ← HP:0000506 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0000506（PMID ORPHA:26791）
+
+骨骼系统异常 ← HP:0000924 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0000924（PMID ORPHA:26791）
+
+癫痫发作 ← HP:0001250 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0001250（PMID ORPHA:26791）
+
+无反射 ← HP:0001284 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0001284（PMID ORPHA:26791）
+
+肝功能减退 ← HP:0001410 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0001410（PMID ORPHA:26791）
+
+心脏形态异常 ← HP:0001627 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0001627（PMID ORPHA:26791）
+
+充血性心力衰竭 ← HP:0001635 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0001635（PMID ORPHA:26791）
+
+代谢性酸中毒 ← HP:0001942 ← 证据锚点 ev:HPOA:ORPHA:26791:HP:0001942（PMID ORPHA:26791）

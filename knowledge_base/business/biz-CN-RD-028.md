@@ -1,0 +1,53 @@
+# 临床情景：家族性地中海热
+
+本文档为**结构化临床情景**（非真实患者原始病历），由该疾病在 HPO 策展标注库中的表型集合归一化生成，每一段落中的表型均标注 HPO 标识与文献证据（PMID），可用于演示「沉睡线索挖掘」与「表型归一化」流程。
+
+## 主诉
+家族性地中海热患者，因「焦虑、皮疹、脑膜炎」就诊。
+
+## 现病史
+患者自幼/青年期起腹水（HP:0001541，关联强度 HP:0040283，证据 ORPHA:342）；心肌梗死（HP:0001658，关联强度 HP:0040283，证据 ORPHA:342）；胰腺炎（HP:0001733，关联强度 HP:0040283，证据 ORPHA:342）；脾大（HP:0001744，关联强度 HP:0040283，证据 ORPHA:342）；吸收不良（HP:0002024，关联强度 HP:0040283，证据 ORPHA:342）；腹膜炎（HP:0002586，关联强度 HP:0040283，证据 ORPHA:342）；血管炎（HP:0002633，关联强度 HP:0040283，证据 ORPHA:342）。
+
+## 体格检查与辅助检查
+淋巴结肿大（HP:0002716）；骨关节炎（HP:0002758）；下背痛（HP:0003419）；红细胞沉降率升高（HP:0003565）；肠梗阻（HP:0005214）；Gastrointestinal infarctions（HP:0005244）。
+
+## 既往史与家族史
+既往体健，否认传染病史；家族中无类似疾病记录。
+
+## 溯源说明
+
+焦虑 ← HP:0000739 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0000739（PMID ORPHA:342）
+
+皮疹 ← HP:0000988 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0000988（PMID ORPHA:342）
+
+脑膜炎 ← HP:0001287 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0001287（PMID ORPHA:342）
+
+腹水 ← HP:0001541 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0001541（PMID ORPHA:342）
+
+心肌梗死 ← HP:0001658 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0001658（PMID ORPHA:342）
+
+胰腺炎 ← HP:0001733 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0001733（PMID ORPHA:342）
+
+脾大 ← HP:0001744 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0001744（PMID ORPHA:342）
+
+吸收不良 ← HP:0002024 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0002024（PMID ORPHA:342）
+
+腹膜炎 ← HP:0002586 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0002586（PMID ORPHA:342）
+
+血管炎 ← HP:0002633 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0002633（PMID ORPHA:342）
+
+淋巴结肿大 ← HP:0002716 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0002716（PMID ORPHA:342）
+
+骨关节炎 ← HP:0002758 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0002758（PMID ORPHA:342）
+
+下背痛 ← HP:0003419 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0003419（PMID ORPHA:342）
+
+红细胞沉降率升高 ← HP:0003565 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0003565（PMID ORPHA:342）
+
+肠梗阻 ← HP:0005214 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0005214（PMID ORPHA:342）
+
+Gastrointestinal infarctions ← HP:0005244 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0005244（PMID ORPHA:342）
+
+急性肝衰竭 ← HP:0006554 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0006554（PMID ORPHA:342）
+
+足部水肿 ← HP:0010741 ← 证据锚点 ev:HPOA:ORPHA:342:HP:0010741（PMID ORPHA:342）

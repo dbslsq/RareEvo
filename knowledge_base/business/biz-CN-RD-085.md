@@ -1,0 +1,53 @@
+# 临床情景：鸟氨酸氨甲酰基转移酶缺乏症
+
+本文档为**结构化临床情景**（非真实患者原始病历），由该疾病在 HPO 策展标注库中的表型集合归一化生成，每一段落中的表型均标注 HPO 标识与文献证据（PMID），可用于演示「沉睡线索挖掘」与「表型归一化」流程。
+
+## 主诉
+鸟氨酸氨甲酰基转移酶缺乏症患者，因「结合胆红素升高、部分凝血活酶时间延长、注意缺陷多动障碍」就诊。
+
+## 现病史
+患者自幼/青年期起谵妄（HP:0031258，关联强度 HP:0040283，证据 ORPHA:664）；肝衰竭（HP:0001399，关联强度 HP:0040281，证据 ORPHA:664）；脾大（HP:0001744，关联强度 HP:0040281，证据 ORPHA:664）；低血糖（HP:0001943，关联强度 HP:0040281，证据 ORPHA:664）；高氨血症（HP:0001987，关联强度 HP:0040281，证据 ORPHA:664）；氨基酸尿（HP:0003355，关联强度 HP:0040281，证据 ORPHA:664）；癫痫发作（HP:0001250，关联强度 HP:0040282，证据 ORPHA:664）。
+
+## 体格检查与辅助检查
+肌张力低下（HP:0001252）；嗜睡（HP:0001254）；昏迷（HP:0001259）；脑病（HP:0001298）；Respiratory alkalosis（HP:0001950）；吸吮无力（HP:0002033）。
+
+## 既往史与家族史
+既往体健，否认传染病史；家族中无类似疾病记录。
+
+## 溯源说明
+
+结合胆红素升高 ← HP:0002908 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0002908（PMID ORPHA:664）
+
+部分凝血活酶时间延长 ← HP:0003645 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0003645（PMID ORPHA:664）
+
+注意缺陷多动障碍 ← HP:0007018 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0007018（PMID ORPHA:664）
+
+谵妄 ← HP:0031258 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0031258（PMID ORPHA:664）
+
+肝衰竭 ← HP:0001399 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0001399（PMID ORPHA:664）
+
+脾大 ← HP:0001744 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0001744（PMID ORPHA:664）
+
+低血糖 ← HP:0001943 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0001943（PMID ORPHA:664）
+
+高氨血症 ← HP:0001987 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0001987（PMID ORPHA:664）
+
+氨基酸尿 ← HP:0003355 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0003355（PMID ORPHA:664）
+
+癫痫发作 ← HP:0001250 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0001250（PMID ORPHA:664）
+
+肌张力低下 ← HP:0001252 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0001252（PMID ORPHA:664）
+
+嗜睡 ← HP:0001254 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0001254（PMID ORPHA:664）
+
+昏迷 ← HP:0001259 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0001259（PMID ORPHA:664）
+
+脑病 ← HP:0001298 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0001298（PMID ORPHA:664）
+
+Respiratory alkalosis ← HP:0001950 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0001950（PMID ORPHA:664）
+
+吸吮无力 ← HP:0002033 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0002033（PMID ORPHA:664）
+
+Protein avoidance ← HP:0002038 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0002038（PMID ORPHA:664）
+
+厌食 ← HP:0002039 ← 证据锚点 ev:HPOA:ORPHA:664:HP:0002039（PMID ORPHA:664）

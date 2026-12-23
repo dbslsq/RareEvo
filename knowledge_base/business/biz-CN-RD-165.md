@@ -1,0 +1,53 @@
+# 临床情景：Lennox-Gastaut 综合征
+
+本文档为**结构化临床情景**（非真实患者原始病历），由该疾病在 HPO 策展标注库中的表型集合归一化生成，每一段落中的表型均标注 HPO 标识与文献证据（PMID），可用于演示「沉睡线索挖掘」与「表型归一化」流程。
+
+## 主诉
+Lennox-Gastaut 综合征患者，因「智力障碍、脑病、EEG with focal sharp slow waves」就诊。
+
+## 现病史
+患者自幼/青年期起行为异常（HP:0000708，关联强度 HP:0040282，证据 ORPHA:2382）；攻击行为（HP:0000718，关联强度 HP:0040282，证据 ORPHA:2382）；孤独症行为（HP:0000729，关联强度 HP:0040282，证据 ORPHA:2382）；易激惹（HP:0000737，关联强度 HP:0040282，证据 ORPHA:2382）；多动（HP:0000752，关联强度 HP:0040282，证据 ORPHA:2382）；精神衰退（HP:0001268，关联强度 HP:0040282，证据 ORPHA:2382）；肌阵挛（HP:0001336，关联强度 HP:0040282，证据 ORPHA:2382）。
+
+## 体格检查与辅助检查
+双侧强直-阵挛发作（HP:0002069）；脑电图异常（HP:0002353）；脑干形态异常（HP:0002363）；跌倒（HP:0002527）；不典型失神发作（HP:0007270）；全面性强直发作（HP:0010818）。
+
+## 既往史与家族史
+既往体健，否认传染病史；家族中无类似疾病记录。
+
+## 溯源说明
+
+智力障碍 ← HP:0001249 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0001249（PMID ORPHA:2382）
+
+脑病 ← HP:0001298 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0001298（PMID ORPHA:2382）
+
+EEG with focal sharp slow waves ← HP:0011195 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0011195（PMID ORPHA:2382）
+
+行为异常 ← HP:0000708 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0000708（PMID ORPHA:2382）
+
+攻击行为 ← HP:0000718 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0000718（PMID ORPHA:2382）
+
+孤独症行为 ← HP:0000729 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0000729（PMID ORPHA:2382）
+
+易激惹 ← HP:0000737 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0000737（PMID ORPHA:2382）
+
+多动 ← HP:0000752 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0000752（PMID ORPHA:2382）
+
+精神衰退 ← HP:0001268 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0001268（PMID ORPHA:2382）
+
+肌阵挛 ← HP:0001336 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0001336（PMID ORPHA:2382）
+
+双侧强直-阵挛发作 ← HP:0002069 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0002069（PMID ORPHA:2382）
+
+脑电图异常 ← HP:0002353 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0002353（PMID ORPHA:2382）
+
+脑干形态异常 ← HP:0002363 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0002363（PMID ORPHA:2382）
+
+跌倒 ← HP:0002527 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0002527（PMID ORPHA:2382）
+
+不典型失神发作 ← HP:0007270 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0007270（PMID ORPHA:2382）
+
+全面性强直发作 ← HP:0010818 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0010818（PMID ORPHA:2382）
+
+失张力发作 ← HP:0010819 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0010819（PMID ORPHA:2382）
+
+Personality disorder ← HP:0012075 ← 证据锚点 ev:HPOA:ORPHA:2382:HP:0012075（PMID ORPHA:2382）

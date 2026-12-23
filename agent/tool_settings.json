@@ -1,0 +1,234 @@
+[
+  {
+    "name": "retrieve_clauses",
+    "params": [],
+    "source": "mcp",
+    "enabled": true,
+    "inputs": "{'query': {'title': 'Query', 'type': 'string', 'description': 'see tool description'}, 'doc_types': {'anyOf': [{'items': {'type': 'string'}, 'type': 'array'}, {'type': 'null'}], 'default': None, 'title': 'Doc Types', 'description': 'see tool description', 'type': 'string'}, 'top_k': {'default': 5, 'title': 'Top K', 'type': 'integer', 'description': 'see tool description'}, 'require_locator': {'default': True, 'title': 'Require Locator', 'type': 'boolean', 'description': 'see tool description'}}",
+    "output_type": "object",
+    "description": "在知识库中定位指南/目录/文献的条款级片段。\n\n    Args:\n        query: 自然语言或结构化查询（如 \"ORDO:0003053 确诊依据\"）\n        doc_types: guideline / consensus / paper / catalog，留空表示不限\n        top_k: 返回条数\n        require_locator: 是否强制要求可定位坐标（溯源场景应保持 True）\n    "
+  },
+  {
+    "name": "normalize_phenotype",
+    "params": [],
+    "source": "mcp",
+    "enabled": true,
+    "inputs": "{'text': {'title': 'Text', 'type': 'string', 'description': 'see tool description'}, 'source_type': {'default': 'chief_complaint', 'title': 'Source Type', 'type': 'string', 'description': 'see tool description'}, 'top_k': {'default': 10, 'title': 'Top K', 'type': 'integer', 'description': 'see tool description'}}",
+    "output_type": "object",
+    "description": "将业务层自由文本映射到 HPO 标准概念空间。\n\n    Args:\n        text: 原始片段（主诉 / 现病史 / 检验异常描述 / 影像所见）\n        source_type: chief_complaint / history / lab / imaging\n        top_k: 返回候选数量上限\n    "
+  },
+  {
+    "name": "kg_query",
+    "params": [],
+    "source": "mcp",
+    "enabled": true,
+    "inputs": "{'entity_type': {'title': 'Entity Type', 'type': 'string', 'description': 'see tool description'}, 'entity_id': {'title': 'Entity Id', 'type': 'string', 'description': 'see tool description'}, 'relation_types': {'items': {'type': 'string'}, 'title': 'Relation Types', 'type': 'array', 'description': 'see tool description'}, 'hop': {'default': 2, 'title': 'Hop', 'type': 'integer', 'description': 'see tool description'}, 'min_confidence': {'default': 0.3, 'title': 'Min Confidence', 'type': 'number', 'description': 'see tool description'}, 'with_provenance': {'default': True, 'title': 'With Provenance', 'type': 'boolean', 'description': 'see tool description'}}",
+    "output_type": "object",
+    "description": "在本体上执行受约束多跳遍历。\n\n    Args:\n        entity_type: 起点实体类型（Disease / Phenotype / LabTest / Drug / Department）\n        entity_id: 起点实体标准 ID（如 ORDO:0003053）\n        relation_types: 关系白名单，如 [\"suggests\",\"presents\"]；空表示不限\n        hop: 跳数上限，默认 2\n        min_confidence: 置信度剪枝阈值\n        with_provenance: 是否挂载证据锚点\n    "
+  },
+  {
+    "name": "kg_reverse_refs",
+    "params": [],
+    "source": "mcp",
+    "enabled": true,
+    "inputs": "{'evidence_id': {'title': 'Evidence Id', 'type': 'string', 'description': 'see tool description'}}",
+    "output_type": "object",
+    "description": "反向引用查询：找出所有依赖某段指南证据的结论边，支撑决策溯源场景。\n\n    Args:\n        evidence_id: 证据锚点 ID（如 GDL-2019-CN-001#p12）\n    "
+  },
+  {
+    "name": "aidp_search",
+    "params": [
+      {
+        "type": "string",
+        "name": "kds_list",
+        "description": "JSON string array of knowledge base IDs",
+        "description_zh": "要检索的知识库 ID 列表",
+        "optional": false
+      },
+      {
+        "type": "string",
+        "name": "search_method",
+        "description": "Retrieval channels: vector_search, full_text_search, graph_search or a pipe-separated combination",
+        "description_zh": "检索方式：向量、全文、图谱或使用竖线分隔的组合",
+        "default": "vector_search|full_text_search|graph_search",
+        "optional": true
+      },
+      {
+        "type": "boolean",
+        "name": "reranking_enable",
+        "description": "Enable reranking",
+        "description_zh": "是否启用重排序",
+        "default": true,
+        "optional": true
+      },
+      {
+        "type": "string",
+        "name": "reranking_mode",
+        "description": "Reranking strategy: performance, high_accuracy or jargon_coverage",
+        "description_zh": "重排策略：性能优先、精度优先或术语覆盖",
+        "default": "performance",
+        "optional": true
+      },
+      {
+        "type": "boolean",
+        "name": "rewrite_enable",
+        "description": "Enable query rewrite",
+        "description_zh": "是否启用黑话改写",
+        "default": false,
+        "optional": true
+      },
+      {
+        "type": "boolean",
+        "name": "related_search_enable",
+        "description": "Enable related search",
+        "description_zh": "是否启用关联 Chunk 检索",
+        "default": false,
+        "optional": true
+      },
+      {
+        "type": "float",
+        "name": "score_threshold",
+        "description": "Score threshold 0-1",
+        "description_zh": "相似度阈值（0-1）",
+        "default": 0.0,
+        "optional": true,
+        "constraints": {
+          "ge": 0.0,
+          "le": 1.0
+        }
+      },
+      {
+        "type": "integer",
+        "name": "top_k",
+        "description": "Top K results",
+        "description_zh": "返回结果数量（1-100）",
+        "default": 10,
+        "optional": true,
+        "constraints": {
+          "ge": 1,
+          "le": 100
+        }
+      },
+      {
+        "type": "boolean",
+        "name": "multi_modal",
+        "description": "Return multimodal chunks",
+        "description_zh": "是否返回多模态块（图片/表格）",
+        "default": true,
+        "optional": true
+      },
+      {
+        "type": "integer",
+        "name": "vector_candidates",
+        "description": "Vector candidates",
+        "description_zh": "向量初步检索条数；固定整数，1–500",
+        "default": 10,
+        "optional": true,
+        "constraints": {
+          "ge": 1,
+          "le": 500
+        }
+      },
+      {
+        "type": "integer",
+        "name": "full_text_candidates",
+        "description": "Full-text candidates",
+        "description_zh": "全文初步检索条数；固定整数，1–500",
+        "default": 10,
+        "optional": true,
+        "constraints": {
+          "ge": 1,
+          "le": 500
+        }
+      },
+      {
+        "type": "integer",
+        "name": "hybrid_top_k",
+        "description": "Vector/full-text cap (1-100); the sum with graph_top_k must not exceed top_k",
+        "description_zh": "向量／全文返回上限；固定整数，1–100；与图谱返回上限之和不能超过返回条数上限",
+        "default": 5,
+        "optional": true,
+        "constraints": {
+          "ge": 1,
+          "le": 100
+        }
+      },
+      {
+        "type": "integer",
+        "name": "graph_top_k",
+        "description": "Graph cap (1-100); the sum with hybrid_top_k must not exceed top_k",
+        "description_zh": "图谱返回上限；固定整数，1–100；与向量／全文返回上限之和不能超过返回条数上限",
+        "default": 5,
+        "optional": true,
+        "constraints": {
+          "ge": 1,
+          "le": 100
+        }
+      },
+      {
+        "type": "float",
+        "name": "vector_score_threshold",
+        "description": "Vector threshold",
+        "description_zh": "向量检索分数阈值，范围 0–1",
+        "default": 0.0,
+        "optional": true,
+        "constraints": {
+          "ge": 0.0,
+          "le": 1.0
+        }
+      },
+      {
+        "type": "float",
+        "name": "full_text_score_threshold",
+        "description": "Full-text threshold",
+        "description_zh": "全文检索分数阈值，范围 0–1",
+        "default": 0.0,
+        "optional": true,
+        "constraints": {
+          "ge": 0.0,
+          "le": 1.0
+        }
+      },
+      {
+        "type": "float",
+        "name": "graph_score_threshold",
+        "description": "Graph threshold",
+        "description_zh": "图谱检索分数阈值，范围 0–1",
+        "default": 0.0,
+        "optional": true,
+        "constraints": {
+          "ge": 0.0,
+          "le": 1.0
+        }
+      },
+      {
+        "type": "boolean",
+        "name": "graph_reranking_enable",
+        "description": "Include graph results in unified reranking",
+        "description_zh": "图谱是否参与统一重排；固定布尔值",
+        "default": true,
+        "optional": true
+      },
+      {
+        "type": "boolean",
+        "name": "query_expansion_enable",
+        "description": "Enable query expansion",
+        "description_zh": "是否启用查询扩展",
+        "default": false,
+        "optional": true
+      },
+      {
+        "type": "string",
+        "name": "kwargs",
+        "description": "",
+        "description_zh": null,
+        "optional": false
+      }
+    ],
+    "source": "local",
+    "enabled": true,
+    "inputs": "{\"query\": {\"type\": \"string\", \"description\": \"The search query string.\", \"description_zh\": \"搜索查询词\"}, \"kds_list\": {\"type\": \"array\", \"description\": \"The list of knowledge base IDs (kds_id) to search. If not provided, uses the kds_list from tool configuration.\", \"description_zh\": \"要检索的知识库 ID 列表，如不提供则使用工具配置中的 kds_list\", \"nullable\": true}}",
+    "output_type": "string",
+    "description": "Searches AIDP knowledge bases using configured vector, full-text, graph or combined retrieval. Returns text, table, and image chunks with title and text content. Image chunks include a safe Markdown image marker. When an image is relevant, copy that marker unchanged into the answer near the paragraph it illustrates; never invent or expose an image URL. Use when users ask about domain-specific knowledge stored in AIDP knowledge bases."
+  }
+]

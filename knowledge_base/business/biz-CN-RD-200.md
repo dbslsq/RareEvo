@@ -1,0 +1,53 @@
+# 临床情景：血栓性血小板减少性紫癜
+
+本文档为**结构化临床情景**（非真实患者原始病历），由该疾病在 HPO 策展标注库中的表型集合归一化生成，每一段落中的表型均标注 HPO 标识与文献证据（PMID），可用于演示「沉睡线索挖掘」与「表型归一化」流程。
+
+## 主诉
+血栓性血小板减少性紫癜患者，因「血小板减少、网织红细胞增多、微血管病性溶血性贫血」就诊。
+
+## 现病史
+患者自幼/青年期起呼吸困难（HP:0002094，关联强度 HP:0040281，证据 ORPHA:54057）；全身性肌无力（HP:0003324，关联强度 HP:0040281，证据 ORPHA:54057）；癫痫发作（HP:0001250，关联强度 HP:0040282，证据 ORPHA:54057）；昏迷（HP:0001259，关联强度 HP:0040282，证据 ORPHA:54057）；意识模糊（HP:0001289，关联强度 HP:0040282，证据 ORPHA:54057）；卒中（HP:0001297，关联强度 HP:0040282，证据 ORPHA:54057）；腹泻（HP:0002014，关联强度 HP:0040282，证据 ORPHA:54057）。
+
+## 体格检查与辅助检查
+腹痛（HP:0002027）；头痛（HP:0002315）；Abnormal circulating lactate dehydrogenase concentration（HP:0045040）；肾功能不全（HP:0000083）；蛋白尿（HP:0000093）；神经系统异常（HP:0000707）。
+
+## 既往史与家族史
+既往体健，否认传染病史；家族中无类似疾病记录。
+
+## 溯源说明
+
+血小板减少 ← HP:0001873 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0001873（PMID ORPHA:54057）
+
+网织红细胞增多 ← HP:0001923 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0001923（PMID ORPHA:54057）
+
+微血管病性溶血性贫血 ← HP:0001937 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0001937（PMID ORPHA:54057）
+
+呼吸困难 ← HP:0002094 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0002094（PMID ORPHA:54057）
+
+全身性肌无力 ← HP:0003324 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0003324（PMID ORPHA:54057）
+
+癫痫发作 ← HP:0001250 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0001250（PMID ORPHA:54057）
+
+昏迷 ← HP:0001259 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0001259（PMID ORPHA:54057）
+
+意识模糊 ← HP:0001289 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0001289（PMID ORPHA:54057）
+
+卒中 ← HP:0001297 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0001297（PMID ORPHA:54057）
+
+腹泻 ← HP:0002014 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0002014（PMID ORPHA:54057）
+
+腹痛 ← HP:0002027 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0002027（PMID ORPHA:54057）
+
+头痛 ← HP:0002315 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0002315（PMID ORPHA:54057）
+
+Abnormal circulating lactate dehydrogenase concentration ← HP:0045040 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0045040（PMID ORPHA:54057）
+
+肾功能不全 ← HP:0000083 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0000083（PMID ORPHA:54057）
+
+蛋白尿 ← HP:0000093 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0000093（PMID ORPHA:54057）
+
+神经系统异常 ← HP:0000707 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0000707（PMID ORPHA:54057）
+
+血尿 ← HP:0000790 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0000790（PMID ORPHA:54057）
+
+心肌梗死 ← HP:0001658 ← 证据锚点 ev:HPOA:ORPHA:54057:HP:0001658（PMID ORPHA:54057）

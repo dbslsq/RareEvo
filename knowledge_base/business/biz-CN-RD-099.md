@@ -1,0 +1,53 @@
+# 临床情景：丙酸血症
+
+本文档为**结构化临床情景**（非真实患者原始病历），由该疾病在 HPO 策展标注库中的表型集合归一化生成，每一段落中的表型均标注 HPO 标识与文献证据（PMID），可用于演示「沉睡线索挖掘」与「表型归一化」流程。
+
+## 主诉
+丙酸血症患者，因「贫血、食欲差、血小板减少」就诊。
+
+## 现病史
+患者自幼/青年期起Increased level of hippuric acid in urine（HP:0410066，关联强度 20/20，证据 PMID:22626821,PMID:19551947）；嗜睡（HP:0001254，关联强度 相关，证据 OMIM:606054）；急性脑病（HP:0006846，关联强度 相关，证据 OMIM:606054）；肌张力障碍（HP:0001332，关联强度 相关，证据 OMIM:606054）；身材矮小（HP:0004322，关联强度 相关，证据 OMIM:606054）；癫痫发作（HP:0001250，关联强度 相关，证据 OMIM:606054）；Propionyl-CoA carboxylase deficiency（HP:0003353，关联强度 相关，证据 OMIM:606054）。
+
+## 体格检查与辅助检查
+肝大（HP:0002240）；骨质疏松（HP:0000939）；生长发育迟缓（HP:0001508）；脱水（HP:0001944）；低血糖（HP:0001943）；高氨血症（HP:0001987）。
+
+## 既往史与家族史
+既往体健，否认传染病史；家族中无类似疾病记录。
+
+## 溯源说明
+
+贫血 ← HP:0001903 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0001903（PMID OMIM:606054）
+
+食欲差 ← HP:0004396 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0004396（PMID OMIM:606054）
+
+血小板减少 ← HP:0001873 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0001873（PMID OMIM:606054）
+
+Increased level of hippuric acid in urine ← HP:0410066 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0410066（PMID PMID:22626821,PMID:19551947）
+
+嗜睡 ← HP:0001254 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0001254（PMID OMIM:606054）
+
+急性脑病 ← HP:0006846 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0006846（PMID OMIM:606054）
+
+肌张力障碍 ← HP:0001332 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0001332（PMID OMIM:606054）
+
+身材矮小 ← HP:0004322 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0004322（PMID OMIM:606054）
+
+癫痫发作 ← HP:0001250 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0001250（PMID OMIM:606054）
+
+Propionyl-CoA carboxylase deficiency ← HP:0003353 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0003353（PMID OMIM:606054）
+
+肝大 ← HP:0002240 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0002240（PMID OMIM:606054）
+
+骨质疏松 ← HP:0000939 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0000939（PMID OMIM:606054）
+
+生长发育迟缓 ← HP:0001508 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0001508（PMID OMIM:606054）
+
+脱水 ← HP:0001944 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0001944（PMID OMIM:606054）
+
+低血糖 ← HP:0001943 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0001943（PMID OMIM:606054）
+
+高氨血症 ← HP:0001987 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0001987（PMID OMIM:606054）
+
+婴儿期喂养困难 ← HP:0008872 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0008872（PMID OMIM:606054）
+
+便秘 ← HP:0002019 ← 证据锚点 ev:HPOA:OMIM:606054:HP:0002019（PMID OMIM:606054）

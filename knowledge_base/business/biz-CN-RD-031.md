@@ -1,0 +1,53 @@
+# 临床情景：戈谢病
+
+本文档为**结构化临床情景**（非真实患者原始病历），由该疾病在 HPO 策展标注库中的表型集合归一化生成，每一段落中的表型均标注 HPO 标识与文献证据（PMID），可用于演示「沉睡线索挖掘」与「表型归一化」流程。
+
+## 主诉
+戈谢病患者，因「脾大、贫血、肝大」就诊。
+
+## 现病史
+患者自幼/青年期起Decreased beta-glucocerebrosidase level（HP:0003656，关联强度 HP:0040281，证据 ORPHA:355）；疲劳（HP:0012378，关联强度 HP:0040281，证据 ORPHA:355）；斜视（HP:0000486，关联强度 HP:0040282，证据 ORPHA:355）；抑郁（HP:0000716，关联强度 HP:0040282，证据 ORPHA:355）；青春期延迟（HP:0000823，关联强度 HP:0040282，证据 ORPHA:355）；骨骼系统异常（HP:0000924，关联强度 HP:0040282，证据 ORPHA:355）；骨量减少（HP:0000938，关联强度 HP:0040282，证据 ORPHA:355）。
+
+## 体格检查与辅助检查
+胆石症（HP:0001081）；智力障碍（HP:0001249）；共济失调（HP:0001251）；关节脱位（HP:0001373）；生长迟缓（HP:0001510）；血小板减少（HP:0001873）。
+
+## 既往史与家族史
+既往体健，否认传染病史；家族中无类似疾病记录。
+
+## 溯源说明
+
+脾大 ← HP:0001744 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0001744（PMID ORPHA:355）
+
+贫血 ← HP:0001903 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0001903（PMID ORPHA:355）
+
+肝大 ← HP:0002240 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0002240（PMID ORPHA:355）
+
+Decreased beta-glucocerebrosidase level ← HP:0003656 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0003656（PMID ORPHA:355）
+
+疲劳 ← HP:0012378 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0012378（PMID ORPHA:355）
+
+斜视 ← HP:0000486 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0000486（PMID ORPHA:355）
+
+抑郁 ← HP:0000716 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0000716（PMID ORPHA:355）
+
+青春期延迟 ← HP:0000823 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0000823（PMID ORPHA:355）
+
+骨骼系统异常 ← HP:0000924 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0000924（PMID ORPHA:355）
+
+骨量减少 ← HP:0000938 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0000938（PMID ORPHA:355）
+
+胆石症 ← HP:0001081 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0001081（PMID ORPHA:355）
+
+智力障碍 ← HP:0001249 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0001249（PMID ORPHA:355）
+
+共济失调 ← HP:0001251 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0001251（PMID ORPHA:355）
+
+关节脱位 ← HP:0001373 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0001373（PMID ORPHA:355）
+
+生长迟缓 ← HP:0001510 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0001510（PMID ORPHA:355）
+
+血小板减少 ← HP:0001873 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0001873（PMID ORPHA:355）
+
+白细胞总数减少 ← HP:0001882 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0001882（PMID ORPHA:355）
+
+发热 ← HP:0001945 ← 证据锚点 ev:HPOA:ORPHA:355:HP:0001945（PMID ORPHA:355）

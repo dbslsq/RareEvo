@@ -1,0 +1,53 @@
+# 临床情景：自身免疫性垂体炎
+
+本文档为**结构化临床情景**（非真实患者原始病历），由该疾病在 HPO 策展标注库中的表型集合归一化生成，每一段落中的表型均标注 HPO 标识与文献证据（PMID），可用于演示「沉睡线索挖掘」与「表型归一化」流程。
+
+## 主诉
+自身免疫性垂体炎患者，因「Autoimmune hypoparathyroidism、低钙血症、高磷血症」就诊。
+
+## 现病史
+患者自幼/青年期起白内障（HP:0000518，关联强度 HP:0040282，证据 ORPHA:36913）；高钙尿症（HP:0002150，关联强度 HP:0040282，证据 ORPHA:36913）；感觉异常（HP:0003401，关联强度 HP:0040282，证据 ORPHA:36913）；自身抗体阳性（HP:0030057，关联强度 HP:0040282，证据 ORPHA:36913）；Decreased circulating parathyroid hormone level（HP:0031817，关联强度 HP:0040282，证据 ORPHA:36913）；Chvostek sign（HP:0031990，关联强度 HP:0040282，证据 ORPHA:36913）；感觉减退（HP:0033748，关联强度 HP:0040282，证据 ORPHA:36913）。
+
+## 体格检查与辅助检查
+Trousseau sign（HP:6000919）；结膜炎（HP:0000509）；抑郁（HP:0000716）；易激惹（HP:0000737）；幻觉（HP:0000738）；焦虑（HP:0000739）。
+
+## 既往史与家族史
+既往体健，否认传染病史；家族中无类似疾病记录。
+
+## 溯源说明
+
+Autoimmune hypoparathyroidism ← HP:0011771 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0011771（PMID ORPHA:36913）
+
+低钙血症 ← HP:0002901 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0002901（PMID ORPHA:36913）
+
+高磷血症 ← HP:0002905 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0002905（PMID ORPHA:36913）
+
+白内障 ← HP:0000518 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0000518（PMID ORPHA:36913）
+
+高钙尿症 ← HP:0002150 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0002150（PMID ORPHA:36913）
+
+感觉异常 ← HP:0003401 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0003401（PMID ORPHA:36913）
+
+自身抗体阳性 ← HP:0030057 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0030057（PMID ORPHA:36913）
+
+Decreased circulating parathyroid hormone level ← HP:0031817 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0031817（PMID ORPHA:36913）
+
+Chvostek sign ← HP:0031990 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0031990（PMID ORPHA:36913）
+
+感觉减退 ← HP:0033748 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0033748（PMID ORPHA:36913）
+
+Trousseau sign ← HP:6000919 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:6000919（PMID ORPHA:36913）
+
+结膜炎 ← HP:0000509 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0000509（PMID ORPHA:36913）
+
+抑郁 ← HP:0000716 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0000716（PMID ORPHA:36913）
+
+易激惹 ← HP:0000737 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0000737（PMID ORPHA:36913）
+
+幻觉 ← HP:0000738 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0000738（PMID ORPHA:36913）
+
+焦虑 ← HP:0000739 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0000739（PMID ORPHA:36913）
+
+反射减弱 ← HP:0001265 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0001265（PMID ORPHA:36913）
+
+意识模糊 ← HP:0001289 ← 证据锚点 ev:HPOA:ORPHA:36913:HP:0001289（PMID ORPHA:36913）

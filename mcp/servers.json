@@ -1,0 +1,14 @@
+[
+  {
+    "mcp_server_name": "RareEvo-表型归一化",
+    "mcp_url": "http://mcp-host:8002/mcp"
+  },
+  {
+    "mcp_server_name": "RareEvo-指南证据检索",
+    "mcp_url": "http://mcp-host:8003/mcp"
+  },
+  {
+    "mcp_server_name": "RareEvo-罕见病知识图谱",
+    "mcp_url": "http://mcp-host:8001/mcp"
+  }
+]

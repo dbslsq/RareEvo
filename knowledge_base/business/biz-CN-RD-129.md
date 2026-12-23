@@ -1,0 +1,53 @@
+# 临床情景：Bardet-Biedl 综合征
+
+本文档为**结构化临床情景**（非真实患者原始病历），由该疾病在 HPO 策展标注库中的表型集合归一化生成，每一段落中的表型均标注 HPO 标识与文献证据（PMID），可用于演示「沉睡线索挖掘」与「表型归一化」流程。
+
+## 主诉
+Bardet-Biedl 综合征患者，因「视网膜营养不良、阴茎发育不良、慢性肾脏病」就诊。
+
+## 现病史
+患者自幼/青年期起Impaired fasting glucose（HP:0025691，关联强度 HP:0040282，证据 ORPHA:110）；轴后多指（HP:0100259，关联强度 HP:0040282，证据 ORPHA:110）；认知障碍（HP:0100543，关联强度 HP:0040282，证据 ORPHA:110）；神经源性膀胱（HP:0000011，关联强度 HP:0040283，证据 ORPHA:110）；隐睾（HP:0000028，关联强度 HP:0040283，证据 ORPHA:110）；膀胱输尿管反流（HP:0000076，关联强度 HP:0040283，证据 ORPHA:110）；马蹄肾（HP:0000085，关联强度 HP:0040283，证据 ORPHA:110）。
+
+## 体格检查与辅助检查
+肾病综合征（HP:0000100）；肾积水（HP:0000126）；多囊卵巢（HP:0000147）；下颌后缩（HP:0000278）；眼距过宽（HP:0000316）；人中长（HP:0000343）。
+
+## 既往史与家族史
+既往体健，否认传染病史；家族中无类似疾病记录。
+
+## 溯源说明
+
+视网膜营养不良 ← HP:0000556 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0000556（PMID ORPHA:110）
+
+阴茎发育不良 ← HP:0008736 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0008736（PMID ORPHA:110）
+
+慢性肾脏病 ← HP:0012622 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0012622（PMID ORPHA:110）
+
+Impaired fasting glucose ← HP:0025691 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0025691（PMID ORPHA:110）
+
+轴后多指 ← HP:0100259 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0100259（PMID ORPHA:110）
+
+认知障碍 ← HP:0100543 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0100543（PMID ORPHA:110）
+
+神经源性膀胱 ← HP:0000011 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0000011（PMID ORPHA:110）
+
+隐睾 ← HP:0000028 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0000028（PMID ORPHA:110）
+
+膀胱输尿管反流 ← HP:0000076 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0000076（PMID ORPHA:110）
+
+马蹄肾 ← HP:0000085 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0000085（PMID ORPHA:110）
+
+肾病综合征 ← HP:0000100 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0000100（PMID ORPHA:110）
+
+肾积水 ← HP:0000126 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0000126（PMID ORPHA:110）
+
+多囊卵巢 ← HP:0000147 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0000147（PMID ORPHA:110）
+
+下颌后缩 ← HP:0000278 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0000278（PMID ORPHA:110）
+
+眼距过宽 ← HP:0000316 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0000316（PMID ORPHA:110）
+
+人中长 ← HP:0000343 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0000343（PMID ORPHA:110）
+
+听力障碍 ← HP:0000365 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0000365（PMID ORPHA:110）
+
+中耳炎 ← HP:0000388 ← 证据锚点 ev:HPOA:ORPHA:110:HP:0000388（PMID ORPHA:110）

@@ -1,0 +1,53 @@
+# 临床情景：糖原累积病（I型、Ⅱ型）
+
+本文档为**结构化临床情景**（非真实患者原始病历），由该疾病在 HPO 策展标注库中的表型集合归一化生成，每一段落中的表型均标注 HPO 标识与文献证据（PMID），可用于演示「沉睡线索挖掘」与「表型归一化」流程。
+
+## 主诉
+糖原累积病（I型、Ⅱ型）患者，因「心肌病、Increased myocardial glycogen content、肌病」就诊。
+
+## 现病史
+患者自幼/青年期起新生儿低血糖（HP:0001998，关联强度 相关，证据 OMIM:261740）；发绀（HP:0000961，关联强度 相关，证据 OMIM:261740）；心动过缓（HP:0001662，关联强度 3/5，证据 PMID:15877279）；心脏增大（HP:0001640，关联强度 3/5，证据 PMID:15877279）；充血性心力衰竭（HP:0001635，关联强度 4/5，证据 PMID:15877279）；胸腔积液（HP:0002202，关联强度 2/5，证据 PMID:15877279）；ST segment elevation（HP:0012251，关联强度 2/5，证据 PMID:15877279）。
+
+## 体格检查与辅助检查
+低血压（HP:0002615）；巨舌（HP:0000158）；臀位（HP:0001623）；Shortened PR interval（HP:0005165）；肾脏增大（HP:0000105）；癫痫发作（HP:0001250）。
+
+## 既往史与家族史
+既往体健，否认传染病史；家族中无类似疾病记录。
+
+## 溯源说明
+
+心肌病 ← HP:0001638 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0001638（PMID PMID:15877279）
+
+Increased myocardial glycogen content ← HP:0034532 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0034532（PMID PMID:15877279）
+
+肌病 ← HP:0003198 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0003198（PMID OMIM:261740）
+
+新生儿低血糖 ← HP:0001998 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0001998（PMID OMIM:261740）
+
+发绀 ← HP:0000961 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0000961（PMID OMIM:261740）
+
+心动过缓 ← HP:0001662 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0001662（PMID PMID:15877279）
+
+心脏增大 ← HP:0001640 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0001640（PMID PMID:15877279）
+
+充血性心力衰竭 ← HP:0001635 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0001635（PMID PMID:15877279）
+
+胸腔积液 ← HP:0002202 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0002202（PMID PMID:15877279）
+
+ST segment elevation ← HP:0012251 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0012251（PMID PMID:15877279）
+
+低血压 ← HP:0002615 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0002615（PMID PMID:15877279）
+
+巨舌 ← HP:0000158 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0000158（PMID PMID:15877279）
+
+臀位 ← HP:0001623 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0001623（PMID PMID:15877279）
+
+Shortened PR interval ← HP:0005165 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0005165（PMID PMID:15877279）
+
+肾脏增大 ← HP:0000105 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0000105（PMID PMID:15877279）
+
+癫痫发作 ← HP:0001250 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0001250（PMID PMID:15877279）
+
+Left axis deviation ← HP:0033568 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0033568（PMID PMID:15877279）
+
+Peripheral edema ← HP:0012398 ← 证据锚点 ev:HPOA:OMIM:261740:HP:0012398（PMID PMID:15877279）

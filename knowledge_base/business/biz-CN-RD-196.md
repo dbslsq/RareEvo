@@ -1,0 +1,53 @@
+# 临床情景：系统性肥大细胞增多症
+
+本文档为**结构化临床情景**（非真实患者原始病历），由该疾病在 HPO 策展标注库中的表型集合归一化生成，每一段落中的表型均标注 HPO 标识与文献证据（PMID），可用于演示「沉睡线索挖掘」与「表型归一化」流程。
+
+## 主诉
+系统性肥大细胞增多症患者，因「嗜酸性粒细胞总数增高、正色素性贫血、正细胞性贫血」就诊。
+
+## 现病史
+患者自幼/青年期起发热（HP:0001945，关联强度 HP:0040282，证据 ORPHA:98849）；白细胞总数增多（HP:0001974，关联强度 HP:0040282，证据 ORPHA:98849）；头痛（HP:0002315，关联强度 HP:0040282，证据 ORPHA:98849）；Myeloproliferative disorder（HP:0005547，关联强度 HP:0040282，证据 ORPHA:98849）；疲劳（HP:0012378，关联强度 HP:0040282，证据 ORPHA:98849）；Bone marrow hypercellularity（HP:0031020，关联强度 HP:0040282，证据 ORPHA:98849）；骨质疏松（HP:0000939，关联强度 HP:0040283，证据 ORPHA:98849）。
+
+## 体格检查与辅助检查
+荨麻疹（HP:0001025）；晕厥（HP:0001279）；心动过速（HP:0001649）；脾大（HP:0001744）；腹泻（HP:0002014）；恶心（HP:0002018）。
+
+## 既往史与家族史
+既往体健，否认传染病史；家族中无类似疾病记录。
+
+## 溯源说明
+
+嗜酸性粒细胞总数增高 ← HP:0001880 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0001880（PMID ORPHA:98849）
+
+正色素性贫血 ← HP:0001895 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0001895（PMID ORPHA:98849）
+
+正细胞性贫血 ← HP:0001897 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0001897（PMID ORPHA:98849）
+
+发热 ← HP:0001945 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0001945（PMID ORPHA:98849）
+
+白细胞总数增多 ← HP:0001974 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0001974（PMID ORPHA:98849）
+
+头痛 ← HP:0002315 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0002315（PMID ORPHA:98849）
+
+Myeloproliferative disorder ← HP:0005547 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0005547（PMID ORPHA:98849）
+
+疲劳 ← HP:0012378 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0012378（PMID ORPHA:98849）
+
+Bone marrow hypercellularity ← HP:0031020 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0031020（PMID ORPHA:98849）
+
+骨质疏松 ← HP:0000939 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0000939（PMID ORPHA:98849）
+
+荨麻疹 ← HP:0001025 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0001025（PMID ORPHA:98849）
+
+晕厥 ← HP:0001279 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0001279（PMID ORPHA:98849）
+
+心动过速 ← HP:0001649 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0001649（PMID ORPHA:98849）
+
+脾大 ← HP:0001744 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0001744（PMID ORPHA:98849）
+
+腹泻 ← HP:0002014 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0002014（PMID ORPHA:98849）
+
+恶心 ← HP:0002018 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0002018（PMID ORPHA:98849）
+
+腹痛 ← HP:0002027 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0002027（PMID ORPHA:98849）
+
+呼吸系统异常 ← HP:0002086 ← 证据锚点 ev:HPOA:ORPHA:98849:HP:0002086（PMID ORPHA:98849）

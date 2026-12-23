@@ -1,0 +1,53 @@
+# 临床情景：β-酮硫解酶缺乏症
+
+本文档为**结构化临床情景**（非真实患者原始病历），由该疾病在 HPO 策展标注库中的表型集合归一化生成，每一段落中的表型均标注 HPO 标识与文献证据（PMID），可用于演示「沉睡线索挖掘」与「表型归一化」流程。
+
+## 主诉
+β-酮硫解酶缺乏症患者，因「酸中毒、代谢性酸中毒、发热」就诊。
+
+## 现病史
+患者自幼/青年期起呕吐（HP:0002013，关联强度 HP:0040281，证据 ORPHA:134）；高尿酸血症（HP:0002149，关联强度 HP:0040281，证据 ORPHA:134）；呼吸急促（HP:0002789，关联强度 HP:0040281，证据 ORPHA:134）；酮尿（HP:0002919，关联强度 HP:0040281，证据 ORPHA:134）；Abnormality of mental function（HP:0011446，关联强度 HP:0040281，证据 ORPHA:134）；淡漠（HP:0000741，关联强度 HP:0040282，证据 ORPHA:134）；昏迷（HP:0001259，关联强度 HP:0040282，证据 ORPHA:134）。
+
+## 体格检查与辅助检查
+日间过度嗜睡（HP:0001262）；血小板增多（HP:0001894）；脱水（HP:0001944）；白细胞总数增多（HP:0001974）；高氨血症（HP:0001987）；酮症酸中毒（HP:0001993）。
+
+## 既往史与家族史
+既往体健，否认传染病史；家族中无类似疾病记录。
+
+## 溯源说明
+
+酸中毒 ← HP:0001941 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0001941（PMID ORPHA:134）
+
+代谢性酸中毒 ← HP:0001942 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0001942（PMID ORPHA:134）
+
+发热 ← HP:0001945 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0001945（PMID ORPHA:134）
+
+呕吐 ← HP:0002013 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0002013（PMID ORPHA:134）
+
+高尿酸血症 ← HP:0002149 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0002149（PMID ORPHA:134）
+
+呼吸急促 ← HP:0002789 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0002789（PMID ORPHA:134）
+
+酮尿 ← HP:0002919 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0002919（PMID ORPHA:134）
+
+Abnormality of mental function ← HP:0011446 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0011446（PMID ORPHA:134）
+
+淡漠 ← HP:0000741 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0000741（PMID ORPHA:134）
+
+昏迷 ← HP:0001259 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0001259（PMID ORPHA:134）
+
+日间过度嗜睡 ← HP:0001262 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0001262（PMID ORPHA:134）
+
+血小板增多 ← HP:0001894 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0001894（PMID ORPHA:134）
+
+脱水 ← HP:0001944 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0001944（PMID ORPHA:134）
+
+白细胞总数增多 ← HP:0001974 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0001974（PMID ORPHA:134）
+
+高氨血症 ← HP:0001987 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0001987（PMID ORPHA:134）
+
+酮症酸中毒 ← HP:0001993 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0001993（PMID ORPHA:134）
+
+腹泻 ← HP:0002014 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0002014（PMID ORPHA:134）
+
+意识水平下降 ← HP:0004372 ← 证据锚点 ev:HPOA:ORPHA:134:HP:0004372（PMID ORPHA:134）
